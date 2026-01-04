@@ -1,4 +1,4 @@
-# WanAnimate for RunPod Serverless
+# WanAnimate for RunPod Serverless New
 [한국어 README 보기](README_kr.md)
 
 This project provides a Python client for generating animated videos from images using [WanAnimate](https://humanaigc.github.io/wan-animate/) model through RunPod's serverless endpoint. The client supports S3 upload functionality, control points, and batch processing capabilities.
